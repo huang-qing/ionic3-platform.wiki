@@ -2,7 +2,7 @@
 
 [VMware for MAC]()
 
-[technology stack](./ionic3-technology-stack)
+[ionic3:technology stack](./ionic3-technology-stack)
 
 [ionic3:development tools](./ionic3-development-tools)
 
