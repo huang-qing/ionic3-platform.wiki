@@ -12,8 +12,8 @@ JavaScript ( JS ) 是一种轻量级解释型的，或是JIT编译型的程序�
 
 ## typescript
 
-![Typescript](https://raw.githubusercontent.com/wiki/huang-qing/ionic3-platform/images/typescript.jpg)
-![Typescript](https://raw.githubusercontent.com/wiki/huang-qing/ionic3-platform/images/typescript-types.jpg)
+![Typescript](./images/typescript.jpg)
+![Typescript](./images/typescript-types.jpg)
 
 [Typescript](https://www.tslang.cn/)
 
