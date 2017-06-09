@@ -2,7 +2,7 @@
 
 ## javascript 
 
-![javascript](./images/js.jpg)
+![javascript](https://raw.githubusercontent.com/wiki/huang-qing/ionic3-platform/images/js.jpg)
 
 [MDN开发者文档](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript)
 
@@ -12,8 +12,8 @@ JavaScript ( JS ) 是一种轻量级解释型的，或是JIT编译型的程序�
 
 ## typescript
 
-![Typescript](./images/typescript.jpg)
-![Typescript](./images/typescript-types.jpg)
+![Typescript](https://raw.githubusercontent.com/wiki/huang-qing/ionic3-platform/images/typescript.jpg)
+![Typescript](https://raw.githubusercontent.com/wiki/huang-qing/ionic3-platform/images/typescript-types.jpg)
 
 [Typescript](https://www.tslang.cn/)
 
