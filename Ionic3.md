@@ -151,13 +151,6 @@ $ ionic start MyIonic2Project tutorial --v2
  * 
  */
 
-/**
- * ionic2 to ionic3 
- * https://ionicacademy.com/ionic-3-lazy-loading/
- * 
- * !!!使用npm加载node_modules，不要使用cnpm，webpack会出现错误，无法打包lazy-loading懒加载文件!!!
- * 
- */
 
 
 /**
