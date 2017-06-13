@@ -1,6 +1,6 @@
 # Welcome to the ionic3-platform wiki!
 
-[VMware for MAC]()
+[VMware for MAC](./VMware_for_MAC)
 
 [ionic2 to ionic3](./ionic2-to-ionic3)
 
