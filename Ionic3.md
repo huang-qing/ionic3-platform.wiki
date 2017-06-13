@@ -118,19 +118,7 @@ $ ionic start MyIonic2Project tutorial --v2
  * 
  * IOS:
  * 
- * VMware:
- * http://www.jianshu.com/p/25d2d781bd98
- * http://www.cnblogs.com/DrHao/p/4921929.html
- * VMware 菜单中的“虚拟机”→“安装 VMware 工具(T)”。Workstation 安装目录下的 darwin.iso 光盘镜像
- * 
- * VMware中的mac与主机windows的硬盘文件共享：
- * http://www.cnblogs.com/85538649/archive/2012/06/07/2539858.html
- * Mac->Finder->Finder 偏好设置->通用->已连接的服务器
- * 
- * 网络：VMware Workstation->编辑->虚拟网络编辑器->NAT
- * 
- * 优化：http://www.cnblogs.com/dr-hao/p/4921929.html
- * 
+
 
  * 
  * 
