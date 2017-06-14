@@ -34,6 +34,12 @@ To update the version of the @ionic/cli-plugin-cordova plugin, run:
 
     $ npm install --save-dev --save-exact @ionic/cli-plugin-cordova@latest
 
+## Ionic Project Install
+
+    $ npm install
+
+> 注意：使用npm加载node_modules，不要使用cnpm，webpack会出现错误，无法打包lazy-loading懒加载文件!!!
+
 ## Ionic CLI
 
 [ionic cli](http://ionicframework.com/docs/cli/)

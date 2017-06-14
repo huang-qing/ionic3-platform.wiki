@@ -123,7 +123,7 @@ $ npm install -g ionic cordova
 ## Update npm packages
 
 ```
-rm -rf node_modules/
+rimraf node_modules/
 npm install
 ```
 
