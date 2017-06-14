@@ -1,161 +1,103 @@
 # Ionic
 
-## Ionic CLI and Cordova
+[ionicframework docs](http://ionicframework.com/docs/)
 
-~~~javascript
-$ cnpm install -g ionic cordova
+## rimraf
 
-$ ionic start cutePuppyPics --v2
+install:
 
-$ ionic serve
+    npm install rimraf -g
 
-~~~
+delete `node_moules` folder:
 
-## Starting a New Ionic 2 App
+    rimraf node_modules
 
-~~~javascript
-$ ionic start MyIonic2Project tutorial --v2
-~~~
+## Ionic Installation
 
-+ `start` will tell the CLI create a new app.
-+ `MyIonic2Project` will be the directory name and the app name from your project.
-+ `tutorial` will be the starter template for your project.
-+ `--v2` tells the CLI that you want a 2.0 project.
+[ionic installation](http://ionicframework.com/docs/intro/installation/)
 
-+ `tabs` : a simple 3 tab layout
-+ `sidemenu`: a layout with a swipable menu on the side
-+ `blank`: a bare starter with a single page
-+ `tutorial`: a guided starter project
+    $ npm install -g ionic@3.3.0 cordova@7.0.1
 
+ionic cordova 将安装到以下目录：
 
+    C:\Users\huangqing\AppData\Roaming\npm
 
-+ vscode
-+ nodejs
-+ npm
-+ Cordova
-+ webpack
-+ gulp
-+ Genymotion 
-+ Android SDK
-+ X-code
+To update the ionic-cli install run:
 
-/**
- * custom-icons:
- * npm run ionic2-custom-icons
- * 
- */
+    $ npm install -g ionic@latest
 
-/**
- * 
- * npm install rimraf -g
- * rimraf node_modules
- * 
- */
+To update the version of the ionic-angular package, run:
 
-/**
- * 
- * 
- * http://ionicframework.com/docs/resources/platform-setup/windows-setup.html
- * https://ionicframework.com/docs/intro/deploying/
- * 
- * Android:
- * http://cordova.apache.org/docs/en/latest/guide/platforms/android/index.html
- * https://cordova.apache.org/docs/en/dev/guide/platforms/android/index.html
- * 
- * 
- * 
- * 
- * ionic cli 2:
- * Build android:
- * ionic platform add android 
- * --- 
- * ionic platform rm android
- * ionic platform add android@latest
- * ionic resources
- * ---
- * ionic run android --prod --release
- * ionic build android --release --prod
- * http://www.jianshu.com/p/dfd98ad47af1
- * 
- * ionic cli 3:
- * https://github.com/ionic-team/ionic-cli/issues/2224
- * 
- * ionic cordova platform add android
- * ionic cordova run android --prod --release
- * ionic cordova build android --release --prod
- * 
- * Sign Android APK：-keytool
- * https://ionicframework.com/docs/intro/deploying/
- * https://cordova.apache.org/docs/en/dev/guide/platforms/android/index.html
- * http://www.jianshu.com/p/dfd98ad47af1
- * http://blog.csdn.net/yu17310133443/article/details/52701492
- * 
- * huangqing:
- * keytool -genkey -v -keystore my-release-key.jks -keyalg RSA -keysize 2048 -validity 10000 -alias my-alias
- * 
- * before android v7.0
- * platforms/android/release-signing.properties 
- * ---config auto signing
- * storeFile=build/outputs/apk/my-release-key.jks
- * keyAlias=my-alias
- * storePassword=huangqing
- * keyPassword=huangqing
- * ---
- * 
- * android>=7.0 use signing v2 :use zipalign before signing
- * cd platforms/android/build/outputs/apk/
- * zipalign -v 4 android-release-unsigned.apk ionic3-demo.apk
- * 
- * jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore my-release-key.jks ionic3-demo.apk my-alias
- * 
- * apksigner verify ionic3-demo.apk
+    $ npm install ionic-angular@latest --save --save-exact
 
- * 
- * 
- */
+To update the version of the @ionic/cli-plugin-cordova plugin, run:
 
-/**
- * 
- * IOS:
- * 
+    $ npm install --save-dev --save-exact @ionic/cli-plugin-cordova@latest
+
+## Ionic CLI
+
+[ionic cli](http://ionicframework.com/docs/cli/)
 
 
- * 
- * 
- * 
- * 
- * 
- * Agreeing to the Xcode/iOS license
- * http://yijiebuyi.com/blog/988227abf54d474a11999c964f5ec038.html
- * 
- * ionic:
- * sudo －s
- * $ npm install -g ionic cordova
- * 
- * 
- * https://github.com/angular/angular-cli/issues/3541
- * 
- * https://cordova.apache.org/docs/en/latest/guide/platforms/ios/
- * 
- */
+    $ ionic info
 
+```
+global packages:
 
+    @ionic/cli-utils : 1.3.0
+    Cordova CLI      : 7.0.1
+    Ionic CLI        : 3.3.0
 
-/**
- * error: ionic build andrid --prod
- * 
- * You may need an appropriate loader to handle this file type. | import * as import35
- * https://github.com/ionic-team/ionic-app-scripts/issues/930
- * This should be fixed in 1.3.6. npm install @ionic/app-scripts@latest
- * 
- * Android signing apk signature V2
- * https://stackoverflow.com/questions/41391531/android-signing-apk-signature-v2
- * 
- */
+local packages:
 
-import { AppConfig } from './demo/app.config';
+    @ionic/app-scripts              : 1.3.7
+    @ionic/cli-plugin-cordova       : 1.3.0
+    @ionic/cli-plugin-ionic-angular : 1.3.1
+    Cordova Platforms               : android 6.2.3
+    Ionic Framework                 : ionic-angular 3.3.0
 
-export {
-    AppConfig as APPCONFIG
-}
+System:
 
+    Node       : v6.11.0
+    OS         : Windows 10
+    Xcode      : not installed
+    ios-deploy : not installed
+    ios-sim    : not installed
+```
+
+Start a local development server for app dev/testing]:
+
+[cli serve](http://ionicframework.com/docs/cli/serve/)
+
+    $ ionic serve 
+
+```
+[INFO] Starting app-scripts server: --port 8100 --p 8100 --livereload-port 35729 --r 35729 --address 0.0.0.0 - Ctrl+C to cancel
+[14:51:02]  watch started ...
+[14:51:02]  build dev started ...
+[14:51:02]  clean started ...
+[14:51:02]  clean finished in 13 ms
+[14:51:02]  copy started ...
+[14:51:02]  transpile started ...
+[14:51:06]  transpile finished in 3.92 s
+[14:51:06]  preprocess started ...
+[14:51:06]  deeplinks started ...
+[14:51:06]  deeplinks finished in 170 ms
+[14:51:06]  preprocess finished in 172 ms
+[14:51:06]  webpack started ...
+[14:51:08]  copy finished in 6.12 s
+[14:51:20]  webpack finished in 13.64 s
+[14:51:20]  sass started ...
+[14:51:22]  sass finished in 2.29 s
+[14:51:22]  postprocess started ...
+[14:51:22]  postprocess finished in 12 ms
+[14:51:22]  lint started ...
+[14:51:22]  build dev finished in 20.15 s
+[14:51:22]  watch ready in 20.61 s
+[14:51:22]  dev server running: http://localhost:8100/
+
+[INFO] Development server running
+       Local: http://localhost:8100
+
+[14:51:26]  lint finished in 4.20 s
+```
