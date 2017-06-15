@@ -70,6 +70,8 @@ JAVA_HOME : C:\Program Files\Java\jdk1.8.0_131
 
 [android studio download](https://developer.android.com/studio/install.html)
 
+[Android Platform Guide](http://cordova.apache.org/docs/en/latest/guide/platforms/android/index.html)
+
 ![android studio](./images/androidStudio.jpg)
 
 Envionment Variables:
