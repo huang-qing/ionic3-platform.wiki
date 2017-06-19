@@ -18,7 +18,7 @@ ionic cordova run android --prod --release
 
 ## Production Builds
 
-android platform:
+### Android platform:
 
 ```
 ionic cordova platform rm android
@@ -57,9 +57,9 @@ Saving android@~6.2.3 into config.xml file ...
 ✔ Copying default image resources into ./resources/android - done!
 ```
 
-build android:
+### Build android:
 
-[cli : --prod --release](http://www.jianshu.com/p/dfd98ad47af1)
+[CLI : --prod --release](http://www.jianshu.com/p/dfd98ad47af1)
 
 [CLI 3:The run / build command has been renamed](https://github.com/ionic-team/ionic-cli/issues/2224)
 
@@ -89,7 +89,7 @@ Built the following apk(s):
         F:/ionic3/ionic3-platform/platforms/android/build/outputs/apk/android-debug.apk
 ```
 
-update resources:
+### Update resources:
 
 ```
 ionic resources
@@ -138,19 +138,49 @@ CN=my-alias, OU=my-alias, O=my-alias, L=my-alias, ST=my-alias, C=my-alias是否�
 [正在存储my-release-key.jks]
 ```
 
-before android v7.0
+## zipalign
+
+```
+cd platforms/android/build/outputs/apk/
+```
+
+zipalign:优化程序
+
+```
+zipalign -v 4 android-release-unsigned.apk ionic3-demo.apk
+```
+
+
+## Signing
+
+### before android v7.0
+
+config auto signing：
+
+创建以下文件：
+```
 platforms/android/release-signing.properties 
----config auto signing
+```
+
+在文件中添加以下配置：
+
+```
 storeFile=build/outputs/apk/my-release-key.jks
 keyAlias=my-alias
-storePassword=huangqing
-keyPassword=huangqing
----
+storePassword=my-alias
+keyPassword=my-alias
+```
 
-android>=7.0 use signing v2 :use zipalign before signing
-cd platforms/android/build/outputs/apk/
-zipalign -v 4 android-release-unsigned.apk ionic3-demo.apk
+### android>=7.0 use signing v2 
 
+```
 jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore my-release-key.jks ionic3-demo.apk my-alias
+```
 
+>use zipalign before signing
+
+## verify sign 验证签名
+
+```
 apksigner verify ionic3-demo.apk
+```
