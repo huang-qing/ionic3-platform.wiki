@@ -16,6 +16,13 @@ sudo －s
 $ npm install -g ionic@3.3.0 cordova@7.0.1
 ```
 
+last version：
+
+```
+$ npm install -g ionic cordova
+```
+
+
 ## 安装项目依赖
 
 尽量使用`npm`，不要使用`cnpm`。会造成ionic webpack 打包错误。
