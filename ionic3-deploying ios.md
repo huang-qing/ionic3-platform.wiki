@@ -1,5 +1,9 @@
 # ionic3 deploying ios
 
+[platform setup](http://ionicframework.com/docs/resources/platform-setup/windows-setup.html)
+
+[deploying to a device](https://ionicframework.com/docs/intro/deploying/)
+
 [Cordova iOS Platform Guide](https://cordova.apache.org/docs/en/latest/guide/platforms/ios/)
 
 ## Terminal指令权限
