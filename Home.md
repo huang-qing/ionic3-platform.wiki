@@ -6,6 +6,8 @@
 
 [ionic2 to ionic3](./ionic2-to-ionic3)
 
+[ionic3.3.0 to ionic3.4.0](./ionic3.3_to_ionic_3.4)
+
 [ionic3](./ionic3)
 
 [ionic3:technology stack](./ionic3-technology-stack)
@@ -17,3 +19,5 @@
 [ionic3:deploying ios](./ionic3-deploying-ios)
 
 [ionic3:error](./ionic3-error)
+
+[ionic3:charts](./Chart.js)
